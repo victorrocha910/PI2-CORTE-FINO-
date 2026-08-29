@@ -2,21 +2,20 @@
   "name": "pi-corte-fino-rfc",
   "private": true,
   "version": "0.0.0",
-  "type": "module",
+  "type": "commonjs",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "devDependencies": {
-    "vite": "^7.3.1"
+    "dev": "node --watch server.js"
   },
   "dependencies": {
     "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.8"
+    "bootstrap": "^5.3.8",
+    "ejs": "^6.0.1",
+    "ejs-layouts": "^0.0.1",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1"
   },
   "description": "Padrão de trabalho em equipe para o repositório [PI-CORTE-FINO-REFAT](https://github.com/GiovaniCavalheri/PI-CORTE-FINO-REFAT).",
-  "main": "index.js",
+  "main": "server.js",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/GiovaniCavalheri/PI-CORTE-FINO-REFAT.git"
